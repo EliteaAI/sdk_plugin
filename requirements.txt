@@ -1,1 +1,1 @@
-elitea-sdk[all]==0.13.21
+elitea-sdk[all]==0.13.22
